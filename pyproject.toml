@@ -89,7 +89,7 @@ dev-pytest = [
   # helpers to check that the documentation matches the runtime warnings. We pin
   # the exact version we last tested with, so when Dependabot bumps it, we know
   # we need to check that the extension still works with the new release.
-  "frequenz-core == 1.6.0",
+  "frequenz-core == 1.7.0",
   # tests/test_decorator.py runs the real decorator to check which calls it
   # accepts. `warnings.deprecated` is only available on Python 3.13 or later.
   "typing-extensions == 4.16.0",
