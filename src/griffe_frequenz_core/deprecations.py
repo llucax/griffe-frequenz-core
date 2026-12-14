@@ -457,7 +457,7 @@ def _symbol_warning(message: str, *, old: str, replacement: str | None) -> str |
     fields = {"old": old} if replacement is None else {"old": old, "new": replacement}
     try:
         warning = message.format(**fields)
-    except (AttributeError, IndexError, KeyError, ValueError):
+    except (AttributeError, IndexError, KeyError, TypeError, ValueError):
         return None
     return warning if warning.strip() else None
 
